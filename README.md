@@ -12,4 +12,4 @@ make
 
 Запуск:
 
-./eigen n m k eps a b k threads filename
+./eigen n m eps a b k threads filename
