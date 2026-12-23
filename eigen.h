@@ -1,0 +1,1 @@
+int find_eigen(double**, int, double, double, int, double *, double);
